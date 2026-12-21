@@ -4,6 +4,7 @@
   "description": "Cost report extension for pi",
   "license": "MIT",
   "type": "module",
+  "packageManager": "pnpm@12.30.1",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ravshansbox/pi-cost.git"
@@ -29,7 +30,7 @@
     "lint:fix": "oxlint --fix",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
-    "check": "npm run typecheck && npm run lint && npm run format:check && npm test"
+    "check": "pnpm run typecheck && pnpm run lint && pnpm run format:check && pnpm test"
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*",

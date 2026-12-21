@@ -19,8 +19,8 @@ For example, run `/cost`, inspect the `week` tab for provider totals, and press 
 ## Development
 
 ```bash
-npm install
-npm run check
+pnpm install
+pnpm run check
 ```
 
 ## Releases
